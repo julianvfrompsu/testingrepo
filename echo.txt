@@ -1,0 +1,1 @@
+Using terminal echo to create this text file
