@@ -1,2 +1,4 @@
 Using terminal echo to create this text file
 I just commited the echo text
+adding or editing text in echo.txt
+im making echo.txt different to see something
